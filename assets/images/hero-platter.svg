@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" role="img" aria-label="Sugar Byte signature trio: Donut Bytes, Sweet Corn Cup, and Japanese Curry Rice">
+  <rect width="420" height="280" rx="22" fill="#FEF3C7"/>
+  <circle cx="350" cy="60" r="46" fill="#FDE68A"/>
+  <circle cx="66" cy="224" r="52" fill="#FDE68A"/>
+  <!-- Curry Bowl -->
+  <ellipse cx="155" cy="186" rx="102" ry="52" fill="#FFFDF9" stroke="#1C1917" stroke-width="3.5"/>
+  <ellipse cx="155" cy="184" rx="88" ry="42" fill="#FEF3C7"/>
+  <path d="M72,186 Q125,156 170,188 Q205,208 238,184 A88,42 0 0,1 72,186 Z" fill="#92400E"/>
+  <rect x="135" y="152" width="60" height="24" rx="7" fill="#D97706" stroke="#78350F" stroke-width="2"/>
+  <!-- Corn Cup -->
+  <path d="M274,126 L362,126 L348,196 Q318,204 288,196 Z" fill="#FFFDF9" stroke="#B45309" stroke-width="3"/>
+  <circle cx="300" cy="116" r="10" fill="#FBBF24"/><circle cx="318" cy="112" r="10" fill="#FBBF24"/><circle cx="336" cy="116" r="10" fill="#FBBF24"/>
+  <!-- Donut Bytes -->
+  <circle cx="115" cy="88" r="30" fill="#F59E0B" stroke="#92400E" stroke-width="2.5"/>
+  <circle cx="115" cy="84" r="26" fill="#451A03"/>
+  <circle cx="165" cy="74" r="32" fill="#FBBF24" stroke="#92400E" stroke-width="2.5"/>
+  <circle cx="165" cy="70" r="28" fill="#B45309"/>
+  <circle cx="212" cy="92" r="28" fill="#F59E0B" stroke="#92400E" stroke-width="2.5"/>
+  <circle cx="212" cy="88" r="24" fill="#65A30D"/>
+</svg>

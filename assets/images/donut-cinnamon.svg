@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Classic Cinnamon Sugar Bytes">
+  <rect width="320" height="220" rx="16" fill="#FEF3C7"/>
+  <ellipse cx="160" cy="176" rx="98" ry="16" fill="#E7D7C1"/>
+  <rect x="78" y="140" width="164" height="32" rx="10" fill="#FFFDF9" stroke="#B45309" stroke-width="3"/>
+  <circle cx="122" cy="116" r="38" fill="#F59E0B" stroke="#92400E" stroke-width="2.5"/>
+  <circle cx="122" cy="112" r="34" fill="#D97706"/>
+  <circle cx="198" cy="116" r="38" fill="#F59E0B" stroke="#92400E" stroke-width="2.5"/>
+  <circle cx="198" cy="112" r="34" fill="#D97706"/>
+  <circle cx="160" cy="100" r="44" fill="#FBBF24" stroke="#92400E" stroke-width="3"/>
+  <circle cx="160" cy="96" r="39" fill="#D97706"/>
+  <circle cx="160" cy="98" r="11" fill="#78350F" opacity="0.25"/>
+  <circle cx="115" cy="95" r="2.2" fill="#92400E"/><circle cx="145" cy="82" r="2" fill="#78350F"/><circle cx="178" cy="90" r="2.2" fill="#92400E"/><circle cx="195" cy="115" r="2" fill="#FFFDF9"/><circle cx="130" cy="128" r="2.2" fill="#FFFDF9"/><circle cx="165" cy="138" r="2" fill="#92400E"/>
+  <rect x="20" y="16" width="96" height="24" rx="12" fill="#1C1917"/>
+  <text x="68" y="32" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#FEF3C7">DONUT BYTES</text>
+</svg>
